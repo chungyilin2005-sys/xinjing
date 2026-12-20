@@ -138,3 +138,7 @@ Playwright 無法驗證語音朗讀的實際聲音、Android 檔案選擇器與 
 ## 授權
 
 霞鶩文楷（LXGW WenKai TC）採 SIL Open Font License 1.1，允許嵌入網頁與再散布子集，但字體本身不可單獨販售。對外散布專案時，建議一併附上該字體的 OFL 授權全文。
+
+## NoUploadWeb 共用頁尾（2026-12-20）
+
+網站現在的網址是 https://nouploadweb.com/xinjing/（帳號主站掛了自訂網域，舊的 github.io 網址會自動轉過來）。設定面板（`#settings`）最後面，「清除所有描寫」按鈕下方，有 `#nuw-footer` 和 `<script src="/shared/nuw.js" defer>`，會從同網域讀 `/tools.json` 畫出「你可能也會用」。這兩個檔案在 `chungyilin2005-sys.github.io` repo，讀不到時只留一行回首頁連結，不影響本工具。`<head>` 裡另有搜尋與分享用的 description、canonical、og 標記。`src/xinjing.template.html` 和建置出來的 `index.html` 都已加上；重新建置時會從範本帶過去。不要刪掉這些。
