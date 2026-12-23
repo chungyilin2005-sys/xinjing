@@ -212,7 +212,8 @@
 ### 3.9 圖示與加到主畫面
 
 - 圖示：磁青底（`#16203A`）泥金（`#D3B169`）霞鶩文楷「心」字，512 px PNG，由 `build.py` 以 Pillow 產生到 `icons/icon-512.png`，以 base64 內嵌為 `<link rel="icon">` 與 `apple-touch-icon`。
-- 在一般 https 網站（GitHub Pages）時，JS 動態加上 data URL 的 manifest：名稱「般若波羅蜜多心經」、短名「心經」、`display: standalone`，圖示同上（`any` 與 `maskable`）。claude.ai 與直接開檔時不加，維持零網路請求。
+- 在一般 https 網站（GitHub Pages）時，JS 加上 `manifest.webmanifest`（名稱「般若波羅蜜多心經」、短名「心經」、`display: standalone`，圖示 192／512，`any` 與 `maskable`）並註冊 `sw.js`，整頁含預錄朗讀可離線使用。claude.ai 與直接開檔時不加，維持零網路請求。
+- 瀏覽器可安裝時，設定面板最下方顯示「安裝到主畫面」按鈕。
 - 已加到主畫面的舊捷徑不會自動換圖示，需刪除後重新加入。
 
 ## 4. 資料儲存
